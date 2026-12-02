@@ -1,8 +1,8 @@
 {
  "seasonYear": 2026,
  "period": 12,
- "final": false,
- "capturedAt": "2026-11-30T19:06:11.487Z",
+ "final": true,
+ "capturedAt": "2026-12-02T02:17:39.417Z",
  "teams": [
   {
    "teamId": "3r1uv8ygmt06vncl",
