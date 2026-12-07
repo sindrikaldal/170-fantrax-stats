@@ -2,7 +2,7 @@
  "seasonYear": 2026,
  "period": 14,
  "final": false,
- "capturedAt": "2026-12-06T15:37:04.297Z",
+ "capturedAt": "2026-12-07T19:11:53.443Z",
  "teams": [
   {
    "teamId": "3r1uv8ygmt06vncl",
@@ -50,7 +50,7 @@
       "D"
      ],
      "starter": true,
-     "points": 1.75
+     "points": 3.75
     },
     {
      "playerId": "04lav",
@@ -208,7 +208,7 @@
       "M"
      ],
      "starter": true,
-     "points": 0
+     "points": 3.5
     },
     {
      "playerId": "05t6x",
@@ -217,7 +217,7 @@
       "F"
      ],
      "starter": true,
-     "points": 1
+     "points": 1.5
     },
     {
      "playerId": "061vn",
@@ -226,7 +226,7 @@
       "F"
      ],
      "starter": true,
-     "points": 10.5
+     "points": 13.5
     },
     {
      "playerId": "0689w",
@@ -276,7 +276,16 @@
       "G"
      ],
      "starter": true,
-     "points": 20.75
+     "points": 25.75
+    },
+    {
+     "playerId": "06dmj",
+     "name": "Jurrien Timber",
+     "positions": [
+      "D"
+     ],
+     "starter": true,
+     "points": 6.25
     },
     {
      "playerId": "0703c",
@@ -285,16 +294,7 @@
       "D"
      ],
      "starter": true,
-     "points": 18.5
-    },
-    {
-     "playerId": "03gu5",
-     "name": "Andrew Robertson",
-     "positions": [
-      "D"
-     ],
-     "starter": true,
-     "points": 0
+     "points": 21.75
     },
     {
      "playerId": "02lp5",
@@ -321,7 +321,7 @@
       "M"
      ],
      "starter": true,
-     "points": 0
+     "points": 9.5
     },
     {
      "playerId": "05r9b",
@@ -330,7 +330,7 @@
       "M"
      ],
      "starter": true,
-     "points": 0
+     "points": 4
     },
     {
      "playerId": "05uht",
@@ -357,7 +357,7 @@
       "F"
      ],
      "starter": true,
-     "points": 13
+     "points": 13.5
     },
     {
      "playerId": "03fgo",
@@ -366,16 +366,16 @@
       "F"
      ],
      "starter": true,
-     "points": 0
+     "points": 5
     },
     {
-     "playerId": "06dmj",
-     "name": "Jurrien Timber",
+     "playerId": "03gu5",
+     "name": "Andrew Robertson",
      "positions": [
       "D"
      ],
      "starter": false,
-     "points": 0
+     "points": 17.75
     },
     {
      "playerId": "05oig",
@@ -470,7 +470,7 @@
       "M"
      ],
      "starter": true,
-     "points": 0.5
+     "points": 5.5
     },
     {
      "playerId": "0522h",
@@ -547,7 +547,7 @@
       "D"
      ],
      "starter": true,
-     "points": 3.75
+     "points": 5.25
     },
     {
      "playerId": "03ksl",
@@ -565,7 +565,7 @@
       "D"
      ],
      "starter": true,
-     "points": 0
+     "points": 15.5
     },
     {
      "playerId": "0635j",
@@ -583,7 +583,7 @@
       "D"
      ],
      "starter": true,
-     "points": 6.75
+     "points": 7.75
     },
     {
      "playerId": "06r5b",
@@ -610,7 +610,7 @@
       "M"
      ],
      "starter": true,
-     "points": 6.5
+     "points": 9
     },
     {
      "playerId": "06f8y",
@@ -628,7 +628,7 @@
       "F"
      ],
      "starter": true,
-     "points": 0
+     "points": 1.5
     },
     {
      "playerId": "067ys",
@@ -705,7 +705,7 @@
       "M"
      ],
      "starter": true,
-     "points": 0
+     "points": 4
     },
     {
      "playerId": "05r34",
@@ -777,7 +777,7 @@
       "M"
      ],
      "starter": false,
-     "points": 0
+     "points": 3
     },
     {
      "playerId": "06mn0",
@@ -809,7 +809,7 @@
       "D"
      ],
      "starter": true,
-     "points": 0
+     "points": 5.25
     },
     {
      "playerId": "05o4b",
@@ -940,7 +940,7 @@
       "D"
      ],
      "starter": true,
-     "points": 6
+     "points": 8
     },
     {
      "playerId": "06fwz",
@@ -958,7 +958,7 @@
       "D"
      ],
      "starter": true,
-     "points": 0
+     "points": 3.5
     },
     {
      "playerId": "02oq6",
@@ -1012,7 +1012,7 @@
       "M"
      ],
      "starter": true,
-     "points": 0
+     "points": 3.5
     },
     {
      "playerId": "070cj",
@@ -1062,7 +1062,7 @@
       "D"
      ],
      "starter": true,
-     "points": 0
+     "points": 6.5
     },
     {
      "playerId": "05omu",
@@ -1089,7 +1089,7 @@
       "M"
      ],
      "starter": true,
-     "points": 0
+     "points": 10
     },
     {
      "playerId": "062p3",
@@ -1107,7 +1107,7 @@
       "M"
      ],
      "starter": true,
-     "points": 0
+     "points": 13.5
     },
     {
      "playerId": "076qg",
@@ -1143,7 +1143,7 @@
       "D"
      ],
      "starter": false,
-     "points": 2.5
+     "points": 3.5
     },
     {
      "playerId": "061va",
@@ -1324,7 +1324,7 @@
       "D"
      ],
      "starter": true,
-     "points": 9.5
+     "points": 12
     },
     {
      "playerId": "05a6e",
@@ -1342,7 +1342,7 @@
       "M"
      ],
      "starter": true,
-     "points": 0
+     "points": 5
     },
     {
      "playerId": "051k0",
@@ -1437,7 +1437,7 @@
       "G"
      ],
      "starter": true,
-     "points": 7.25
+     "points": 5.25
     },
     {
      "playerId": "03rzp",
@@ -1446,7 +1446,7 @@
       "D"
      ],
      "starter": true,
-     "points": 3.5
+     "points": 4.5
     },
     {
      "playerId": "0784y",
@@ -1464,7 +1464,7 @@
       "D"
      ],
      "starter": true,
-     "points": 9.75
+     "points": 10.25
     },
     {
      "playerId": "05l2z",
@@ -1482,7 +1482,7 @@
       "M"
      ],
      "starter": true,
-     "points": 9.5
+     "points": 12.5
     },
     {
      "playerId": "076dq",
@@ -1586,7 +1586,7 @@
       "D"
      ],
      "starter": true,
-     "points": -1
+     "points": -2.25
     },
     {
      "playerId": "05oh0",
@@ -1595,7 +1595,7 @@
       "D"
      ],
      "starter": true,
-     "points": 0
+     "points": 5.5
     },
     {
      "playerId": "06v0y",
@@ -1699,7 +1699,7 @@
       "G"
      ],
      "starter": true,
-     "points": 0
+     "points": 5
     },
     {
      "playerId": "0787y",
@@ -1717,7 +1717,7 @@
       "D"
      ],
      "starter": true,
-     "points": 0.75
+     "points": 9.75
     },
     {
      "playerId": "078wo",
@@ -1735,7 +1735,7 @@
       "D"
      ],
      "starter": true,
-     "points": 13.25
+     "points": 14
     },
     {
      "playerId": "06ezb",
@@ -1744,7 +1744,7 @@
       "D"
      ],
      "starter": true,
-     "points": 0
+     "points": 5.5
     },
     {
      "playerId": "05gcr",
@@ -1780,7 +1780,7 @@
       "F"
      ],
      "starter": true,
-     "points": 8
+     "points": 9.5
     },
     {
      "playerId": "06y9o",
