@@ -2,7 +2,7 @@
  "seasonYear": 2026,
  "period": 15,
  "final": false,
- "capturedAt": "2026-12-13T21:28:00.997Z",
+ "capturedAt": "2026-12-15T01:32:09.618Z",
  "teams": [
   {
    "teamId": "3r1uv8ygmt06vncl",
@@ -23,7 +23,7 @@
       "D"
      ],
      "starter": true,
-     "points": 9.5
+     "points": 8.5
     },
     {
      "playerId": "050jq",
@@ -50,7 +50,7 @@
       "D"
      ],
      "starter": true,
-     "points": 0
+     "points": 17
     },
     {
      "playerId": "04lav",
@@ -68,7 +68,7 @@
       "M"
      ],
      "starter": true,
-     "points": 0
+     "points": 7
     },
     {
      "playerId": "06jgs",
@@ -172,7 +172,7 @@
       "D"
      ],
      "starter": true,
-     "points": -0.75
+     "points": 0.25
     },
     {
      "playerId": "061xs",
@@ -202,15 +202,6 @@
      "points": 0.5
     },
     {
-     "playerId": "06pe1",
-     "name": "Mateus Fernandes",
-     "positions": [
-      "M"
-     ],
-     "starter": true,
-     "points": 0
-    },
-    {
      "playerId": "051k3",
      "name": "Jacob Ramsey",
      "positions": [
@@ -236,6 +227,15 @@
      ],
      "starter": true,
      "points": 10
+    },
+    {
+     "playerId": "0794h",
+     "name": "Sorba Thomas",
+     "positions": [
+      "F"
+     ],
+     "starter": true,
+     "points": 2.5
     },
     {
      "playerId": "076kd",
@@ -285,7 +285,7 @@
       "D"
      ],
      "starter": true,
-     "points": 0.25
+     "points": -0.75
     },
     {
      "playerId": "0703c",
@@ -303,7 +303,7 @@
       "D"
      ],
      "starter": true,
-     "points": 0
+     "points": 2
     },
     {
      "playerId": "05gcc",
@@ -366,7 +366,7 @@
       "F"
      ],
      "starter": true,
-     "points": 0
+     "points": 6.5
     },
     {
      "playerId": "06dmj",
@@ -488,7 +488,7 @@
       "F"
      ],
      "starter": true,
-     "points": 0
+     "points": 11
     },
     {
      "playerId": "068y0",
@@ -556,7 +556,7 @@
       "D"
      ],
      "starter": true,
-     "points": 0
+     "points": 11.75
     },
     {
      "playerId": "05nzu",
@@ -628,7 +628,7 @@
       "F"
      ],
      "starter": true,
-     "points": 14.5
+     "points": 15
     },
     {
      "playerId": "0635j",
@@ -705,7 +705,7 @@
       "D"
      ],
      "starter": true,
-     "points": 4.25
+     "points": 5.25
     },
     {
      "playerId": "05ylj",
@@ -777,7 +777,7 @@
       "M"
      ],
      "starter": false,
-     "points": 0
+     "points": 2.5
     },
     {
      "playerId": "0793q",
@@ -809,7 +809,7 @@
       "D"
      ],
      "starter": true,
-     "points": 15.75
+     "points": 16.75
     },
     {
      "playerId": "05nil",
@@ -827,7 +827,7 @@
       "D"
      ],
      "starter": true,
-     "points": 10.25
+     "points": 11.25
     },
     {
      "playerId": "04gpx",
@@ -958,7 +958,7 @@
       "D"
      ],
      "starter": true,
-     "points": 0
+     "points": 5.5
     },
     {
      "playerId": "02oq6",
@@ -1006,15 +1006,6 @@
      "points": 13.5
     },
     {
-     "playerId": "06cms",
-     "name": "Sandro Tonali",
-     "positions": [
-      "M"
-     ],
-     "starter": true,
-     "points": 0
-    },
-    {
      "playerId": "05oig",
      "name": "Liam Delap",
      "positions": [
@@ -1022,6 +1013,15 @@
      ],
      "starter": true,
      "points": 21.5
+    },
+    {
+     "playerId": "06rm8",
+     "name": "Mathys Tel",
+     "positions": [
+      "F"
+     ],
+     "starter": true,
+     "points": 3
     },
     {
      "playerId": "06zbx",
@@ -1033,17 +1033,17 @@
      "points": 0
     },
     {
-     "playerId": "070cj",
-     "name": "Noah Okafor",
+     "playerId": "06cms",
+     "name": "Sandro Tonali",
      "positions": [
-      "F"
+      "M"
      ],
      "starter": false,
      "points": 0
     },
     {
-     "playerId": "06rm8",
-     "name": "Mathys Tel",
+     "playerId": "070cj",
+     "name": "Noah Okafor",
      "positions": [
       "F"
      ],
@@ -1107,7 +1107,7 @@
       "M"
      ],
      "starter": true,
-     "points": 0
+     "points": 10.5
     },
     {
      "playerId": "062p3",
@@ -1193,7 +1193,7 @@
       "G"
      ],
      "starter": true,
-     "points": 0
+     "points": 21.25
     },
     {
      "playerId": "0521z",
@@ -1283,7 +1283,7 @@
       "F"
      ],
      "starter": true,
-     "points": 1
+     "points": 1.5
     },
     {
      "playerId": "03vlj",
@@ -1342,7 +1342,7 @@
       "D"
      ],
      "starter": true,
-     "points": 7.25
+     "points": 7.75
     },
     {
      "playerId": "05220",
@@ -1369,7 +1369,7 @@
       "M"
      ],
      "starter": true,
-     "points": 0
+     "points": 5.5
     },
     {
      "playerId": "051k0",
@@ -1378,7 +1378,7 @@
       "M"
      ],
      "starter": true,
-     "points": 20.5
+     "points": 22.5
     },
     {
      "playerId": "076d3",
@@ -1491,7 +1491,7 @@
       "D"
      ],
      "starter": true,
-     "points": -3
+     "points": -2
     },
     {
      "playerId": "04abn",
@@ -1509,7 +1509,7 @@
       "M"
      ],
      "starter": true,
-     "points": 0
+     "points": 9
     },
     {
      "playerId": "05l8q",
@@ -1595,7 +1595,7 @@
       "D"
      ],
      "starter": true,
-     "points": 12.25
+     "points": 11.25
     },
     {
      "playerId": "06v0g",
@@ -1613,7 +1613,7 @@
       "D"
      ],
      "starter": true,
-     "points": 0.5
+     "points": 0.75
     },
     {
      "playerId": "05oh0",
@@ -1726,7 +1726,7 @@
       "D"
      ],
      "starter": true,
-     "points": 4.25
+     "points": 5.25
     },
     {
      "playerId": "05uhq",
@@ -1753,7 +1753,7 @@
       "D"
      ],
      "starter": true,
-     "points": 6.25
+     "points": 7.25
     },
     {
      "playerId": "0784b",
